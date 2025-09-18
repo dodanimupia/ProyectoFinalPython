@@ -1,0 +1,18 @@
+[
+    {
+        "id": "369565",
+        "descripcion": "Como hacer el proyecto ",
+        "fecha_limite": "2025-10-11",
+        "prioridad": "Alta",
+        "categoria": "itla",
+        "hora_creacion": "2025-09-18 18:24:35"
+    },
+    {
+        "id": "931309",
+        "descripcion": "Ir al curso que es tarde",
+        "fecha_limite": "2025-09-19",
+        "prioridad": "Alta",
+        "categoria": "Otro",
+        "hora_creacion": "2025-09-18 18:33:12"
+    }
+]
